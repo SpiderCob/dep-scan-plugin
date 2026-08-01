@@ -1,0 +1,11 @@
+{
+  "name": "dep-scan",
+  "version": "0.1.0",
+  "description": "Dependency-manifest CVE scanning for Claude Code via the free OSV.dev database, backed by Spidercob's dep-scanner (osv-scan). No API key, no signup.",
+  "author": {
+    "name": "Spidercob",
+    "email": "support@spidercob.com"
+  },
+  "homepage": "https://spidercob.com",
+  "license": "Apache-2.0"
+}

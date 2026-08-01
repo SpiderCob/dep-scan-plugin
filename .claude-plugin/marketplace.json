@@ -1,0 +1,26 @@
+{
+  "name": "dep-scan",
+  "owner": {
+    "name": "Spidercob",
+    "email": "support@spidercob.com",
+    "url": "https://spidercob.com"
+  },
+  "description": "Dependency-manifest CVE scanning for Claude Code from Spidercob.",
+  "plugins": [
+    {
+      "name": "dep-scan",
+      "source": "./",
+      "description": "Dependency-manifest CVE scanning for Claude Code via the free OSV.dev database, backed by Spidercob's dep-scanner (osv-scan). No API key, no signup.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Spidercob",
+        "email": "support@spidercob.com"
+      },
+      "homepage": "https://spidercob.com",
+      "repository": "https://github.com/SpiderCob/dep-scan-plugin",
+      "license": "Apache-2.0",
+      "keywords": ["security", "cve", "dependencies", "osv", "vulnerability", "sast"],
+      "category": "security"
+    }
+  ]
+}
